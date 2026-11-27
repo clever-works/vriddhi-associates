@@ -53,7 +53,11 @@ export default function ContactDetails() {
       </Row>
 
       <Row label="Website">
-        <dd>{site.website}</dd>
+        <dd>
+          <a href={`https://${site.website}`} className={linkClass}>
+            {site.website}
+          </a>
+        </dd>
       </Row>
 
       <Row label="Facebook">
