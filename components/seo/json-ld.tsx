@@ -6,9 +6,9 @@ export default function JsonLd() {
     alternateName: "Vriddhi",
     description:
       "Vriddhi Associates offers end-to-end property solutions, branding and marketing services, MSME business consulting, and multi-level car parking solutions in Chennai and Tamil Nadu.",
-    url: "https://www.vriddhiassociates.com",
-    logo: "https://www.vriddhiassociates.com/logo.png",
-    image: "https://www.vriddhiassociates.com/logo.png",
+    url: "https://vriddhi-associates.com",
+    logo: "https://vriddhi-associates.com/logo.png",
+    image: "https://vriddhi-associates.com/logo.png",
     telephone: "+91-98401-97891",
     email: "vriddhikanchana@gmail.com",
     address: {

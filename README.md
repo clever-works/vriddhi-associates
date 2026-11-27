@@ -125,7 +125,7 @@ public/
 - `components/seo/json-ld.tsx` injects `ProfessionalService` structured data (schema.org) so Google can show rich results — services offered, location, and contact info.
 - Generated icons in `public/`: `favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`, and `og-image.jpg` (1200×630 social share card), all derived from your logo.
 
-**Before going live**, update the placeholder domain `https://www.vriddhiassociates.com` in `app/layout.tsx`, `app/sitemap.ts`, `app/robots.ts`, and `components/seo/json-ld.tsx` to your real domain.
+The site domain `https://vriddhi-associates.com` is set in `app/layout.tsx`, `app/sitemap.ts`, `app/robots.ts`, and `components/seo/json-ld.tsx`. Change it there if the domain ever changes.
 
 ## Accessibility
 
@@ -167,7 +167,7 @@ The form in `components/contact.tsx` is pre-configured for Netlify Forms:
 2. Build command: `npm run build`. Publish directory: `out`.
 3. Deploy. Netlify scans the built HTML during deploy and automatically detects the `contact` form — no dashboard setup required.
 4. Submit a test message from the live site. It'll show up under **Site configuration → Forms** in your Netlify dashboard.
-5. To get an email each time someone submits: in the dashboard go to **Forms → Form notifications → Add notification → Email notification**, and enter the address that should receive them (e.g. `info@vriddhiassociates.com`).
+5. To get an email each time someone submits: in the dashboard go to **Forms → Form notifications → Add notification → Email notification**, and enter the address that should receive them (e.g. `info@vriddhi-associates.com`).
 
 Free tier: 100 submissions/month per site, no separate sign-up beyond your Netlify account.
 
