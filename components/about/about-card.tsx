@@ -25,7 +25,7 @@ export default function AboutCard({ label, className = "", children }: AboutCard
         aria-hidden="true"
         className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-gold-dark via-gold to-gold-light transition-transform duration-500 ease-out group-hover:scale-x-100"
       />
-      <p className="eyebrow">{label}</p>
+      <h3 className="eyebrow">{label}</h3>
       {children}
     </motion.div>
   );

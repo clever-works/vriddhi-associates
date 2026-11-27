@@ -66,7 +66,7 @@ export default function Navbar() {
         <nav aria-label="Primary" className="flex items-center justify-between px-3 py-2 sm:px-5">
           <a href="#top" className="focus-ring flex items-center gap-2 rounded-md">
             <Image
-              src="/logo.png"
+              src="/logo-small.png"
               alt="Vriddhi Associates logo"
               width={160}
               height={107}

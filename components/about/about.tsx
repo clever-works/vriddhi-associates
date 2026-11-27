@@ -15,7 +15,7 @@ export default function About() {
   return (
     <section id="about" className="bg-cream py-24">
       <div className="container-px mx-auto max-w-7xl">
-        <motion.p
+        <motion.h2
           initial="hidden"
           whileInView="visible"
           viewport={viewportOnce}
@@ -23,7 +23,7 @@ export default function About() {
           className="eyebrow"
         >
           About us
-        </motion.p>
+        </motion.h2>
 
         <motion.div
           initial="hidden"

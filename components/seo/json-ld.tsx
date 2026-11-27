@@ -6,9 +6,10 @@ export default function JsonLd() {
     alternateName: "Vriddhi",
     description:
       "Vriddhi Associates offers end-to-end property solutions, branding and marketing services, MSME business consulting, and multi-level car parking solutions in Chennai and Tamil Nadu.",
+    "@id": "https://vriddhi-associates.com/#organization",
     url: "https://vriddhi-associates.com",
     logo: "https://vriddhi-associates.com/logo.png",
-    image: "https://vriddhi-associates.com/logo.png",
+    image: "https://vriddhi-associates.com/og-image.jpg",
     telephone: "+91-98401-97891",
     email: "vriddhikanchana@gmail.com",
     address: {
@@ -17,7 +18,10 @@ export default function JsonLd() {
       addressRegion: "Tamil Nadu",
       addressCountry: "IN",
     },
-    areaServed: "IN",
+    areaServed: [
+      { "@type": "City", name: "Chennai" },
+      { "@type": "State", name: "Tamil Nadu" },
+    ],
     slogan: "Your Trusted Property Partner in Chennai",
     priceRange: "$$",
     sameAs: ["https://www.facebook.com/profile.php?id=100063951946019"],

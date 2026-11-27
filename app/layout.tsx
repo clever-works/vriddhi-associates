@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: "%s | Vriddhi Associates",
   },
   description:
-    "Vriddhi Associates offers end-to-end property solutions, branding and marketing services, MSME business consulting, and multi-level car parking solutions in Chennai and Tamil Nadu.",
+    "Property buying, selling and leasing, branding and marketing, MSME business consulting and multi-level car parking solutions in Chennai, Tamil Nadu.",
   applicationName: "Vriddhi Associates",
   authors: [{ name: "Vriddhi Associates" }],
   category: "business",

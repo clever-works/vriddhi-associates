@@ -23,7 +23,7 @@ export default function Footer() {
       <div className="container-px mx-auto flex max-w-7xl flex-col items-center gap-6 border-t border-cream/10 pt-8 text-center lg:flex-row lg:justify-between lg:gap-10 lg:text-left">
         <div className="flex shrink-0 items-center gap-3">
           <Image
-            src="/logo.png"
+            src="/logo-small.png"
             alt="Vriddhi Associates logo"
             width={140}
             height={93}
