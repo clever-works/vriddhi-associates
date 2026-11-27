@@ -1,21 +1,32 @@
-import Navbar from "@/components/navbar";
-import Hero from "@/components/hero";
-import About from "@/components/about";
-import Services from "@/components/services";
-import Testimonials from "@/components/testimonials";
-import WhyChooseUs from "@/components/why-choose-us";
-import Process from "@/components/process";
-import Industries from "@/components/industries";
-import CtaBanner from "@/components/cta-banner";
-import Contact from "@/components/contact";
-import Footer from "@/components/footer";
-import FloatingContact from "@/components/floating-contact";
-import JsonLd from "@/components/json-ld";
+/**
+ * The home page. Sections appear top to bottom in the order below.
+ * Each section lives in its own file in its own folder under components/.
+ */
+
+// Page frame (always visible)
+import ScrollProgress from "@/components/shared/scroll-progress";
+import Navbar from "@/components/navbar/navbar";
+import Footer from "@/components/footer/footer";
+import FloatingContact from "@/components/floating-contact/floating-contact";
+
+// Page sections
+import Hero from "@/components/hero/hero";
+import About from "@/components/about/about";
+import Services from "@/components/services/services";
+import Testimonials from "@/components/testimonials/testimonials";
+import WhyChooseUs from "@/components/why-choose-us/why-choose-us";
+import Industries from "@/components/industries/industries";
+import CtaBanner from "@/components/cta-banner/cta-banner";
+import Contact from "@/components/contact/contact";
+
+// Search engine data (invisible)
+import JsonLd from "@/components/seo/json-ld";
 
 export default function Home() {
   return (
     <>
       <JsonLd />
+      <ScrollProgress />
       <Navbar />
       <main id="main-content">
         <Hero />
@@ -23,7 +34,6 @@ export default function Home() {
         <Services />
         <Testimonials />
         <WhyChooseUs />
-        <Process />
         <Industries />
         <CtaBanner />
         <Contact />

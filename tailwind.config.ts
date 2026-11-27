@@ -4,6 +4,8 @@ const config: Config = {
   content: [
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts,jsx,tsx}",
+    "./data/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
@@ -37,13 +39,18 @@ const config: Config = {
           "0%": { transform: "translateX(0%)" },
           "100%": { transform: "translateX(-50%)" },
         },
+        glow: {
+          "0%,100%": { transform: "translate3d(0,0,0) scale(1)", opacity: "0.55" },
+          "50%": { transform: "translate3d(30px,-20px,0) scale(1.08)", opacity: "0.8" },
+        },
         floaty: {
           "0%,100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-8px)" },
         },
       },
       animation: {
-        marquee: "marquee 26s linear infinite",
+        marquee: "marquee 40s linear infinite",
+        glow: "glow 12s ease-in-out infinite",
         floaty: "floaty 5s ease-in-out infinite",
       },
     },
