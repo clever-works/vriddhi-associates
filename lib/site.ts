@@ -7,7 +7,7 @@
 export const site = {
   name: "Vriddhi Associates",
   location: "Chennai, Tamil Nadu",
-  website: "vriddhi-associates.com",
+  website: "www.vriddhi-associates.com",
 
   phones: [
     { display: "+91 98401 97891", tel: "+919840197891" },
