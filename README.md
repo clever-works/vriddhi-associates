@@ -74,7 +74,7 @@ components/
   footer/
     footer.tsx              Footer
     facebook-link.tsx       Facebook icon button
-    developer-credit.tsx    "Developed by Clever Works"
+    developer-credit.tsx    "Developed by Clevers Work"
   floating-contact/
     floating-contact.tsx    Bottom-right buttons (puts them together)
     back-to-top-button.tsx
