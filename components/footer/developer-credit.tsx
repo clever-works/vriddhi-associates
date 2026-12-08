@@ -1,4 +1,4 @@
-/** "Developed by Clevers Work" line at the very bottom of the footer. */
+/** "Developed by Clever Works" line at the very bottom of the footer. */
 
 export default function DeveloperCredit() {
   return (
@@ -10,7 +10,7 @@ export default function DeveloperCredit() {
         rel="noopener noreferrer"
         className="focus-ring rounded-sm font-semibold text-gold/80 underline-offset-4 transition-colors hover:text-gold hover:underline"
       >
-        Clevers Work
+        Clever Works
       </a>
     </p>
   );

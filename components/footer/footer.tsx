@@ -1,6 +1,6 @@
 /**
  * Site footer: logo, Facebook link, services list, tagline,
- * copyright and the "Developed by Clevers Work" credit.
+ * copyright and the "Developed by Clever Works" credit.
  *
  * Phones and tablets: everything is stacked and centred.
  * Laptops and up (lg): logo on the left, services in the middle, tagline on the right.
